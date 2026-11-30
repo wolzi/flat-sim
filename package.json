@@ -25,24 +25,24 @@
     "screenshot": "UPDATE_SCREENSHOT=1 playwright test e2e/readme-screenshot.spec.ts"
   },
   "dependencies": {
-    "idb": "^8.0.3",
-    "konva": "^10.7.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-konva": "^19.3.0",
-    "zustand": "^5.0.15"
+    "idb": "^8.0.4",
+    "konva": "^10.11.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-konva": "^19.3.2",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^24.13.3",
-    "@types/react": "^19.2.18",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "fake-indexeddb": "^6.2.5",
-    "oxlint": "^1.81.0",
-    "prettier": "^3.9.9",
+    "@vitejs/plugin-react": "^6.3.0",
+    "fake-indexeddb": "^6.2.8",
+    "oxlint": "^1.95.0",
+    "prettier": "^3.10.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.0",
-    "vitest": "^5.0.2"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
